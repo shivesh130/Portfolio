@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shivesh Tiwari — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">Shivesh<span> </span>Tiwari</div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button class="burger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div id="mobile-menu">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact">Contact</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow-row hero-anim d1">
+        <span class="dot-live"></span>
+        <span class="eyebrow">Open to internships &amp; collaborations</span>
+      </div>
+      <h1 class="hero-anim d2">Shivesh Tiwari<br><span class="grad-text">B.Tech CSE Student</span></h1>
+      <p class="tagline hero-anim d3">Aspiring software engineer passionate about web development, Python, data science, and solving DSA problems one commit at a time.</p>
+      <div class="btn-row hero-anim d4">
+        <button type="button" class="btn btn-primary resume-open">👁 View Resume</button>
+        <a href="#projects" class="btn btn-outline">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="profile-card reveal">
+      <div class="photo-box">
+        <img class="profile-photo" src="assets/images/profile-photo.jpg" alt="Shivesh Tiwari"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="photo-placeholder">
+          <strong>ST</strong>
+          <span>Add your photo</span>
+        </div>
+      </div>
+      <h4>Shivesh Tiwari</h4>
+      <p class="role-sub">B.Tech CSE · 2nd Year</p>
+      <div class="profile-status"><span class="pip"></span><span>Building web apps with React</span></div>
+      <div class="profile-divider"></div>
+      <div class="profile-meta">
+        <div><b>3</b><span>Projects</span></div>
+        <div><b>4</b><span>Certificates</span></div>
+        <div><b>15+</b><span>DSA / week</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">About Me</span>
+      <h2>Who I am &amp; where I'm headed</h2>
+    </div>
+    <div class="about-grid reveal">
+      <div class="about-card">
+        <div class="stat-row">
+          <div class="stat"><b class="grad-text">2nd</b><span>Year, B.Tech CSE</span></div>
+          <div class="stat"><b class="grad-text">15+</b><span>DSA problems / week</span></div>
+          <div class="stat"><b class="grad-text">3</b><span>Projects shipped</span></div>
+          <div class="stat"><b class="grad-text">4</b><span>Certifications</span></div>
+        </div>
+      </div>
+      <div class="about-text">
+        <p>I'm a second-year B.Tech Computer Science student passionate about software development and data science. I enjoy building web applications, solving DSA problems, and continuously improving my programming skills.</p>
+        <p>Currently exploring the intersection of clean frontend engineering and data-driven backends — learning in public, shipping small projects often, and treating every bug as a lesson.</p>
+        <div class="goal-tag">🎯 Goal: Land a strong SDE internship by 3rd year</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section-soft">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Skills</span>
+      <h2>What I work with</h2>
+      <p>A snapshot of the languages, frameworks and tools I use to build and learn.</p>
+    </div>
+    <div class="skills-grid reveal">
+      <div class="skill-card">
+        <h4>💻 Languages</h4>
+        <div class="skill-tags">
+          <span class="skill-chip">Python</span>
+          <span class="skill-chip">C</span>
+          <span class="skill-chip">JavaScript</span>
+          <span class="skill-chip">SQL</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h4>🎨 Frontend</h4>
+        <div class="skill-tags">
+          <span class="skill-chip">HTML</span>
+          <span class="skill-chip">CSS</span>
+          <span class="skill-chip">React</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h4>⚙️ Backend &amp; DB</h4>
+        <div class="skill-tags">
+          <span class="skill-chip">Flask</span>
+          <span class="skill-chip">MySQL</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h4>📊 Data Science</h4>
+        <div class="skill-tags">
+          <span class="skill-chip">NumPy</span>
+          <span class="skill-chip">Pandas</span>
+          <span class="skill-chip">Matplotlib</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h4>🛠️ Tools</h4>
+        <div class="skill-tags">
+          <span class="skill-chip">Git &amp; GitHub</span>
+          <span class="skill-chip">VS Code</span>
+          <span class="skill-chip">Power BI</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h4>🧩 Currently Learning</h4>
+        <div class="skill-tags">
+          <span class="skill-chip">DSA (Advanced)</span>
+          <span class="skill-chip">System Design Basics</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Projects</span>
+      <h2>Things I've built</h2>
+      <p>A mix of web apps and data-science explorations from coursework and self-learning.</p>
+    </div>
+    <div class="proj-grid reveal">
+      <div class="proj-card">
+        <div class="proj-thumb proj-thumb-one">📈</div>
+        <div class="proj-body">
+          <h4>Data Science Journey</h4>
+          <p>A collection of notebooks analyzing real-world datasets — cleaning, visualizing and drawing insights step by step.</p>
+          <div class="tag-row"><span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">Pandas</span><span class="tag">Matplotlib</span></div>
+          <div class="proj-links">
+            <a href="https://github.com/shivesh130" target="_blank" rel="noopener" class="link-btn">GitHub</a>
+            <a href="#" class="link-btn solid">Live Demo</a>
+          </div>
+        </div>
+      </div>
+      <div class="proj-card">
+        <div class="proj-thumb proj-thumb-two">🛒</div>
+        <div class="proj-body">
+          <h4>E-Commerce Website</h4>
+          <p>A full-stack shopping platform with product listings, cart flow, and an admin panel backed by a relational database.</p>
+          <div class="tag-row"><span class="tag">React</span><span class="tag">Flask</span><span class="tag">MySQL</span></div>
+          <div class="proj-links">
+            <a href="https://github.com/shivesh130" target="_blank" rel="noopener" class="link-btn">GitHub</a>
+            <a href="#" class="link-btn solid">Live Demo</a>
+          </div>
+        </div>
+      </div>
+      <div class="proj-card">
+        <div class="proj-thumb proj-thumb-three">🌦️</div>
+        <div class="proj-body">
+          <h4>Weather App</h4>
+          <p>A responsive weather lookup app that fetches live conditions for any city using a public weather API.</p>
+          <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">API</span></div>
+          <div class="proj-links">
+            <a href="https://github.com/shivesh130" target="_blank" rel="noopener" class="link-btn">GitHub</a>
+            <a href="#" class="link-btn solid">Live Demo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section-soft">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Education</span>
+      <h2>Academic background</h2>
+    </div>
+    <div class="timeline reveal">
+      <div class="tl-item">
+        <div class="tl-card">
+          <h4>B.Tech in Computer Science</h4>
+          <p class="school">College Name</p>
+          <span class="tl-year">2025 – 2029</span>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-card">
+          <h4>Higher Secondary (PCM)</h4>
+          <p class="school">School Name</p>
+          <span class="tl-year">2023 – 2025</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Certificates</span>
+      <h2>Verified learning</h2>
+    </div>
+    <div class="cert-grid reveal">
+      <a class="cert-card" href="assets/images/deloitte-data-analytics-certificate.png" target="_blank" rel="noopener" title="View Deloitte certificate">
+        <img class="cert-preview" src="assets/images/deloitte-data-analytics-certificate.png" alt="Deloitte Data Analytics certificate">
+        <h5>Deloitte</h5><span>Data Analytics Job Simulation</span>
+      </a>
+      <div class="cert-card"><div class="cert-icon">🎓</div><h5>Coursera</h5><span>Python for Everybody</span></div>
+      <div class="cert-card"><div class="cert-icon">🌐</div><h5>Cisco</h5><span>Networking Basics</span></div>
+      <div class="cert-card"><div class="cert-icon">🪟</div><h5>Microsoft Learn</h5><span>Azure Fundamentals</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section-soft">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Contact</span>
+      <h2>Let's build something together</h2>
+      <p>Have an opportunity, project idea, or just want to say hi? Send a message.</p>
+    </div>
+    <div class="contact-grid reveal">
+      <div class="contact-info-card">
+        <a class="contact-row" href="mailto:shivesht077@gmail.com"><div class="contact-icon">✉️</div><div><b>Email</b><span>shivesht077@gmail.com</span></div></a>
+        <a class="contact-row" href="https://github.com/shivesh130" target="_blank" rel="noopener"><div class="contact-icon">🐙</div><div><b>GitHub</b><span>github.com/shivesh130</span></div></a>
+        <a class="contact-row" href="https://www.linkedin.com/in/shivesh-tiwari-40264537b/" target="_blank" rel="noopener"><div class="contact-icon">💼</div><div><b>LinkedIn</b><span>linkedin.com/in/shivesh-tiwari-40264537b</span></div></a>
+      </div>
+      <form action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="157f6800-936e-45c6-b63a-07ac9d29ef6c" />
+        <input type="hidden" name="subject" value="New message from your portfolio!" />
+        <input type="hidden" name="from_name" value="Portfolio Contact Form" />
+        <div class="field"><label>Name</label><input type="text" name="name" placeholder="Your name" required /></div>
+        <div class="field"><label>Email</label><input type="email" name="email" placeholder="you@example.com" required /></div>
+        <div class="field"><label>Message</label><textarea name="message" placeholder="Tell me about the opportunity or idea..." required></textarea></div>
+        <button type="submit" class="btn btn-primary contact-submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Shivesh Tiwari</p>
+    <p>Made with <span class="heart">♥</span> using Me</p>
+  </div>
+</footer>
+
+<!-- RESUME PREVIEW MODAL -->
+<div class="resume-modal" id="resume-modal">
+  <div class="backdrop"></div>
+  <div class="resume-panel">
+    <div class="resume-head">
+      <div>
+        <h4>Resume — Shivesh Tiwari</h4>
+        <span>PDF · Updated Dec 2026</span>
+      </div>
+      <div class="resume-actions">
+        <a class="icon-btn" href="assets/documents/resume.pdf" download title="Download">⬇</a>
+        <a class="icon-btn" href="assets/documents/resume.pdf" target="_blank" rel="noopener" title="Open in new tab">⤢</a>
+        <button class="icon-btn" title="Close">✕</button>
+      </div>
+    </div>
+    <div class="resume-body">
+      <iframe src="assets/documents/resume.pdf" title="Resume preview"></iframe>
+    </div>
+  </div>
+</div>
+
+<script src="js/script.js" defer></script>
+
+</body>
+</html>
